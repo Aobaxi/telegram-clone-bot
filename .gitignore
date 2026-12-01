@@ -1,0 +1,24 @@
+# secrets
+config.json
+move_token.txt
+*.session
+*.session-journal
+posters.json
+
+# runtime state
+simplebot/simple_state.json
+simplebot/*.log
+simplebot/tmp/
+simplebot/pack_state.json
+simplebot/pack_skipped.tsv
+sessions/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# os
+.DS_Store
+Thumbs.db
