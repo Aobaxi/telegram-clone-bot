@@ -2,6 +2,7 @@
 
 ![Language](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![License](https://img.shields.io/badge/license-MIT-green)
+![CI](https://github.com/Aobaxi/telegram-clone-bot/actions/workflows/ci.yml/badge.svg)
 ![Status](https://img.shields.io/badge/status-active-brightgreen)
 
 用你自己的 Telegram 账号，把一个公开频道**整批搬**到你自己的频道里：帖子、相册、视频、文件、置顶、评论区（讨论组）都能一起搬，断点续跑、重启不重复、自动跟新。
